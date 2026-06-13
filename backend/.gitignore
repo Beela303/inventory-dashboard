@@ -1,0 +1,17 @@
+__pycache__/
+migrations/
+
+accounts/__pycache__/
+accounts/migrations/
+
+inventory/__pycache__/
+inventory/migrations/
+
+sales/__pycache__/
+sales/migrations/
+
+media/
+pictures/
+
+.env
+.env.local
