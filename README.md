@@ -7,46 +7,46 @@ A production-ready, dark-themed Point of Sale (POS) and Inventory Management sys
 ## HOW THE APP WORKS
 
 ### LOGIN
-![LOGIN](screenshots/login - inventory dashboard.jpg)
+![LOGIN](screenshots/login-inventory-dashboard.jpg)
 
 ### ACCOUNT
-![ACCOUNT](screenshots/account - inventory dashboard.jpg)
+![ACCOUNT](screenshots/account-inventory-dashboard.jpg)
 
 ### CATEGORIES
-![CATEGORIES](screenshots/categories - inventory dashboard.jpg)
+![CATEGORIES](screenshots/categories-inventory-dashboard.jpg)
 
 ### CATEGORY
-![CATEGORY](screenshots/category - inventory dashboard.jpg)
+![CATEGORY](screenshots/category-inventory-dashboard.jpg)
 
 ### ADD CATEGORY
-![ADD CATEGORY](screenshots/add category - inventory dashboard.jpg)
+![ADD CATEGORY](screenshots/add-category-inventory-dashboard.jpg)
 
 ### PRODUCTS
-![PRODUCTS](screenshots/products - inventory dashboard.jpg)
+![PRODUCTS](screenshots/products-inventory-dashboard.jpg)
 
 ### PRODUCT
-![PRODUCT](screenshots/product - inventory dashboard.jpg)
+![PRODUCT](screenshots/product-inventory-dashboard.jpg)
 
 ### ADD PRODUCT
-![ADD PRODUCT](screenshots/add product - inventory dashboard.jpg)
+![ADD PRODUCT](screenshots/add-product-inventory-dashboard.jpg)
 
 ### STOCKS
-![STOCKS](screenshots/stocks - inventory dashboard.jpg)
+![STOCKS](screenshots/stocks-inventory-dashboard.jpg)
 
 ### ADD STOCK
-![ADD STOCK](screenshots/add stock - inventory dashboard.jpg)
+![ADD STOCK](screenshots/add-stock-inventory-dashboard.jpg)
 
 ### STOCK MOVEMENTS
-![STOCK MOVEMENTS](screenshots/stock movements - inventory dashboard.jpg)
+![STOCK MOVEMENTS](screenshots/stock-movements-inventory-dashboard.jpg)
 
 ### ADD STOCK MOVEMENT
-![ADD STOCK MOVEMENT](screenshots/add stock movement - inventory dashboard.jpg)
+![ADD STOCK MOVEMENT](screenshots/add-stock movement-inventory-dashboard.jpg)
 
 ### SALES
-![SALES](screenshots/sales - inventory dashboard.jpg)
+![SALES](screenshots/sales-inventory-dashboard.jpg)
 
 ### ADD SALE
-![ADD SALE](screenshots/add sale - inventory dashboard.jpg)
+![ADD SALE](screenshots/add-sale-inventory-dashboard.jpg)
 
 ---
 
@@ -68,6 +68,7 @@ inventory_dashboard/       # Root Project Directory
     │       ├── Login.jsx
     │       ├── AccountPage.jsx
     │       ├── CategoriesPage.jsx
+    │       ├── LowStockPage.jsx
     │       ├── ProductsPage.jsx
     │       ├── StockPage.jsx
     │       └── StockMovementsPage.jsx
@@ -167,7 +168,7 @@ python manage.py runserver
 Open a secondary terminal workspace, navigate inside your frontend application folder layout, and install your core web asset packages:
 
 ```bash
-cd invenyory_frontend
+cd inventory_frontend
 npm install
 npm install axios
 ```
