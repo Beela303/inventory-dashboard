@@ -40,7 +40,7 @@ A production-ready, dark-themed Point of Sale (POS) and Inventory Management sys
 ![STOCK MOVEMENTS](screenshots/stock-movements-inventory-dashboard.jpg)
 
 ### ADD STOCK MOVEMENT
-![ADD STOCK MOVEMENT](screenshots/add-stock movement-inventory-dashboard.jpg)
+![ADD STOCK MOVEMENT](screenshots/add-stock-movement-inventory-dashboard.jpg)
 
 ### SALES
 ![SALES](screenshots/sales-inventory-dashboard.jpg)
